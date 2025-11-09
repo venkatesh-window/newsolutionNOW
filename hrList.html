@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HR Contacts for Job Opportunities</title>
+  <link href="https://fonts.googleapis.com/css?family=Poppins:400,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="hrList.css">
+</head>
+<body>
+  <div class="heroHeaderHR">
+    <h1>HR Contacts for Job Opportunities</h1>
+    <p>
+      You've learnt everything—now connect with recruiters and launch your future career!<br>
+      1800+ verified HR contacts for internships, jobs, and campus placements.
+    </p>
+  </div>
+  <div class="mainWrapHR">
+    <section class="hrSectionCard">
+      <span class="hrIcon">📇</span>
+      <h2>Access Recruiters & Network</h2>
+      <p class="hrIntro">
+        You've learnt everything and now it's time to connect with recruiters!<br>
+        Access 1800+ verified HR contacts to kickstart your job search.<br>
+        Build your network, apply to companies, and accelerate your career.
+      </p>
+      <div class="statsBox">
+        <strong>What's inside?</strong>
+        <ul class="statsList">
+          <li>1800+ up-to-date recruiter contacts</li>
+          <li>Easy download as Excel/CSV</li>
+          <li>Sorted by company, role, and location</li>
+          <li>Verified and student-friendly connections</li>
+          <li>Tips to increase response rate</li>
+        </ul>
+      </div>
+      <button class="hrBtn" onclick="openHRContacts()">
+        🔗 Access HR Contacts
+      </button>
+      <div id="hrMsg">Opening HR Contacts...</div>
+    </section>
+  </div>
+  <script>
+    function openHRContacts() {
+      var msg = document.getElementById('hrMsg');
+      msg.style.display = 'block';
+      setTimeout(function() {
+        msg.style.display = 'none';
+      }, 1800);
+      window.open('https://drive.google.com/file/d/1ElqmcwDgCfR2F5usHmK93JAsm8V4scIQ/view?usp=drivesdk', '_blank');
+    }
+  </script>
+</body>
+</html>
+
+
+

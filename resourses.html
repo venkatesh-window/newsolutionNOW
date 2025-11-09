@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Podcasts, Expert Guidance & Industry Insights</title>
+  <link href="https://fonts.googleapis.com/css?family=Poppins:400,600&display=swap" rel="stylesheet">
+  </head>
+  <link rel="stylesheet" href="resources.css">
+<body>
+  <div class="heroHeader">
+    <h1>Podcasts, Expert Guidance & Industry Insights</h1>
+    <p>
+      Stay updated with interviews, industry advice, and real experiences.<br>
+      Learn from professionals and unlock the next steps in your career with TEAM IMPACT CIT!
+    </p>
+  </div>
+  <div class="mainWrap">
+    <section class="resourceCard">
+      <span class="resourceIcon">🎙</span>
+      <h2>Curated Learning & Career Resources</h2>
+      <p class="resourceIntro">
+        Podcasts, interviews, and expert articles from industry leaders.<br>
+        Fill gaps, accelerate your growth, and get inspired for your journey ahead.
+      </p>
+      <div class="featureList">
+        <strong>Why these resources?</strong>
+        <ul>
+          <li>Learn new perspectives from top professionals and innovators</li>
+          <li>Stay informed with current industry trends and technologies</li>
+          <li>Apply actionable guidance to real-world situations</li>
+          <li>Prepare for interviews, internships, and future roles</li>
+        </ul>
+      </div>
+      <div class="podcastList">
+        <strong>Popular Podcasts & Shows:</strong>
+        <ul>
+          <li>Impact Talks (TEAM IMPACT CIT)</li>
+          <li>Career Launchpad</li>
+          <li>Engineering Matters</li>
+          <li>Data Skeptic</li>
+          <li>Women in Tech Podcast</li>
+        </ul>
+      </div>
+      <div class="expertTips">
+        <strong>Expert Tips for Industry Success:</strong>
+        <ul>
+          <li>Follow thought leaders and engage with their content</li>
+          <li>Dedicate time for regular learning and skill updates</li>
+          <li>Join webinars, online meetups, and forums</li>
+          <li>Don’t hesitate to reach out for mentorship or guidance</li>
+        </ul>
+      </div>
+      <button class="resourceBtn" onclick="openResource()">
+        🔗 Access All Resources on Linktree
+      </button>
+      <div id="resourceMsg">Opening Linktree Resources...</div>
+    </section>
+  </div>
+  <script>
+    function openResource() {
+      var msg = document.getElementById('resourceMsg');
+      msg.style.display = 'block';
+      setTimeout(function() {
+        msg.style.display = 'none';
+      }, 1800);
+      window.open('https://linktr.ee/IMPACT_CIT?fbclid=PAdGRzdgNgXHNleHRuA2FlbQIxMQABp9Qt9JQWy7hcT-RNxth6aPHbha-CZe9imKnut2O96vscLvtbMO9Ng6PEilLO_aem_UhuLypLa4_fBtKJDWQiCOQ', '_blank');
+    }
+  </script>
+</body>
+</html>
+
+

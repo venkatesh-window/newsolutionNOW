@@ -1,0 +1,317 @@
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ebf2ff 0%, #b6e2fc 100%);
+      color: #232323;
+      min-height: 100vh;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--glass);
+      backdrop-filter: var(--backdrop);
+      padding: 22px 7vw;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.04);
+      border-bottom: 1px solid #D5E7FB;
+    }
+    .navbar h1 {
+      color: var(--primary);
+      font-size: 2.3rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin: 0;
+      background: linear-gradient(90deg,#0A66C2 70%,#35b0ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .navbar nav {
+      display: flex;
+      gap: 36px;
+    }
+    .navbar a {
+      color: #222;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 1.04rem;
+      padding: 5px 16px;
+      border-radius: 6px;
+      transition: background 0.15s, color 0.2s;
+    }
+    .navbar a:hover,
+    .navbar a:focus {
+      background: var(--primary);
+      color: #fff;
+    }
+    .hero {
+      padding: 110px 5vw 60px 5vw;
+      text-align: center;
+      background: radial-gradient(ellipse at 60% 30%, #c9eafd 60%, #eaf6ff 100%);
+    }
+    .hero h2 {
+      font-size: clamp(2.5rem,7vw,3.4rem);
+      font-weight: 800;
+      margin-bottom: 15px;
+      letter-spacing: 1.5px;
+      color: #222b42;
+      text-shadow: 0 2px 16px #0A66C210;
+    }
+    .hero p {
+      font-size: 1.39rem;
+      color: #2d4076;
+      opacity: 0.91;
+      font-weight: 500;
+      margin-top: 7px;
+    }
+    
+    .dashboard {
+      padding: max(5vw,48px) 4vw;
+      max-width: 1320px;
+      margin: auto;
+    }
+    :root {
+      --primary: #0A66C2;
+      --accent: #35b0ff;
+      --glass: rgba(255,255,255,0.62);
+      --backdrop: blur(14px);
+      --card-radius: 2rem;
+      --card-shadow: 0 8px 50px 0 rgba(42,88,183,0.18), 0 1.5px 5px #0A66C210;
+    }
+    .dashboard-title {
+      text-align: center;
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 44px;
+      color: var(--primary);
+      letter-spacing: 0.8px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit,minmax(292px,1fr));
+      gap: 36px;
+      align-items: stretch;
+    }
+    .card {
+      border-radius: var(--card-radius);
+      background: var(--glass);
+      box-shadow: var(--card-shadow);
+      text-align: center;
+      padding: 42px 30px 32px 30px;
+      border: 1.5px solid #d6e5ff;
+      position: relative;
+      transition: box-shadow 0.25s, transform 0.22s, border 0.18s;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .card::before {
+      content: '';
+      position: absolute;
+      z-index: 0;
+      left: -40%;
+      top: -40%;
+      width: 180%;
+      height: 80%;
+      background: radial-gradient(circle at 72% 24%, #0A66C218 0%, transparent 65%);
+      pointer-events: none;
+    }
+    .card h3 {
+      position:relative;
+      z-index:1;
+      color: var(--primary);
+      font-size: 1.36rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+    .card p {
+      position:relative;
+      z-index:1;
+      font-size: 1.06rem;
+      color: #304261;
+      margin: 0;
+      opacity: 0.87;
+      font-weight: 500;
+      letter-spacing: 0.05rem;
+    }
+    .card:hover, .card:focus {
+      box-shadow: 0 8px 40px #197fff20, 0 1.5px 7px #0A66C218;
+      border: 1.6px solid var(--primary);
+      transform: translateY(-8px) scale(1.025);
+      outline: none;
+    }
+    .card:active {
+      transform: scale(0.986);
+    }
+
+    #notes {
+      padding:68px 4vw;
+      background:linear-gradient(110deg, #eaf0fc 80%, #c9eafd 100%);
+    }
+    #notes .container {
+      max-width: 900px; 
+      margin: auto;
+      text-align: center;
+      background: var(--glass);
+      border-radius: 1.6rem;
+      box-shadow: 0 5px 28px #0A66C211;
+      padding: 52px 16px 40px 16px;
+      backdrop-filter: var(--backdrop);
+      border:1px solid #c1e0fa;
+    }
+    #notes h2 {
+      font-size:2.3rem;
+      margin-bottom: 17px;
+      color: var(--primary);
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+    #notes p {
+      color: #444b57;
+      font-size: 1.19rem;
+      margin-bottom: 32px;
+      font-weight: 500;
+    }
+    #notes a {
+      display:inline-block;
+      padding:16px 38px;
+      background: linear-gradient(90deg,#0A66C2 60%,#35b0ff 100%);
+      color:white;
+      border-radius: 8px;
+      text-decoration:none;
+      font-size: 1.16rem;
+      font-weight:700;
+      margin-top:8px;
+      transition:background 0.15s;
+      border:0;
+      box-shadow:0 2px 14px #0A66C210;
+    }
+    #notes a:hover, #notes a:focus {
+      background: linear-gradient(90deg,#197fff 50%,#0A66C2 100%);
+      color: #fff;
+      outline: none;
+    }
+    
+    footer {
+      color: #fff;
+      background: linear-gradient(90deg, #175ea5 65%, #49b8f9 100%);
+      padding: 54px 5vw 24px 5vw;
+      margin-top: 70px;
+      border-top: 1.5px solid #c7deff;
+      box-shadow: 0 3px 45px #0A66C220;
+      font-size: 1.09rem;
+    }
+    footer .footer-top {
+      max-width: 1180px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: flex-start;
+    }
+    footer h3 {
+      color: gold;
+      margin-bottom: 13px;
+      font-size: 1.13rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+    .footer-col {
+      flex:1;
+      min-width:220px;
+      margin-bottom:18px;
+    }
+    footer a {
+      color: #fff;
+      display:block;
+      text-decoration:none;
+      margin-bottom:7px;
+      transition:color 0.16s;
+    }
+    footer a:hover, footer a:focus {
+      color:#ffd900;
+      outline: none;
+    }
+    footer .footer-bottom {
+      text-align:center;
+      margin-top: 23px;
+      border-top:1px solid #eeeeee60;
+      font-size: 1rem;
+      padding-top: 18px;
+      color: #e9f6ff;
+      letter-spacing: 0.8px;
+    }
+    @media (max-width: 1000px) {
+      .navbar { padding: 16px 2vw;}
+      .dashboard { padding:36px 2vw;}
+      #notes { padding:34px 2vw;}
+      footer { padding:34px 2vw 14px 2vw;}
+    }
+    @media (max-width: 850px) {
+      .cards { grid-template-columns: 1fr; }
+      .dashboard { padding:24px 2vw;}
+      .dashboard-title { font-size:1.5rem;}
+      #notes { padding:24px 2vw;}
+    }
+    @media (max-width: 650px) {
+      .navbar { flex-direction: column; gap: 10px; }
+      .navbar nav { gap:16px;}
+      .dashboard { padding:22px 2vw;}
+      .dashboard-title { font-size:1.16rem;}
+      #notes h2 { font-size:1.21rem;}
+      footer .footer-top { flex-direction: column; gap:22px;}
+    }
+    @media (max-width:400px){
+      .hero h2 {font-size:1.18rem;}
+    }
+              font-size: 1.78rem;
+      margin-top: 1px;
+    .certsGrid {
+      display: grid;       
+      grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+      gap: 28px;
+    }
+    .certName {
+      font-size: 1.13rem;
+      font-weight: 600;
+      color: #2277ee;
+      text-decoration: none;
+      margin: 0;
+      display:inline-block;
+      transition: color .11s;
+    }
+    .certBox:hover .certName,
+    .certBox:focus-within .certName {
+      color: #184c9e;
+      text-decoration: underline;
+    }
+    .certDesc {
+      font-size: 0.96rem;
+      color: #404659;
+      font-style: italic;
+      margin: 2px 0 0 0;
+      opacity: 0;
+      max-height: 0;
+      transition: opacity .14s, max-height .17s;
+      overflow: hidden;
+    }
+    .certBox:hover .certDesc,
+    .certBox:focus-within .certDesc {
+      opacity: 0.99;
+      max-height: 80px;
+      transition: opacity .19s .08s, max-height .2s 0s;
+    }
+    .certBox:active,
+    .certBox:focus-within {
+      outline: 2px solid #9ecfff;
+    }
+    @media (max-width:700px) {
+      .certsGrid {
+        grid-template-columns: 1fr;
+      }
+      .certBox { padding: 23px 12px 16px 13px;}
+    }
+    

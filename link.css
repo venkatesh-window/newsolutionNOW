@@ -1,0 +1,133 @@
+ body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(115deg, #f3f7fa 70%, #eaf1ff 100%);
+      color: #253052;
+    }
+    .mainWrapCC {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 0 8vw 42px 8vw;
+    }
+    .collabCardCC {
+      background: #fff;
+      border-radius: 18px;
+      box-shadow: 0 4px 28px #2277ee17;
+      max-width: 700px;
+      width: 100%;
+      margin-top: 48px;
+      margin-bottom: 30px;
+      padding: 38px 38px 32px 38px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .collabIconCC {
+      font-size: 2.45rem;
+      color: #2277ee;
+      margin-bottom: 13px;
+      animation: pulse 2s infinite;
+      display: inline-block;
+    }
+    @keyframes pulse {
+      0%,100% { transform: scale(1);}
+      50% { transform: scale(1.13);}
+    }
+    .collabTitleCC {
+      font-size: 1.6rem;
+      color: #2277ee;
+      font-weight: 700;
+      margin: 0 0 11px 0;
+      text-align: center;
+    }
+    .collabDescCC {
+      font-size: 1.08rem;
+      color: #384a6a;
+      margin-bottom: 18px;
+      margin-top: 0;
+      line-height: 1.54;
+      text-align: center;
+    }
+    .collabBtnRow {
+      display: flex;
+      gap: 24px;
+      margin: 10px 0 0 0;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .collabBtnCC, .internshipBtnCC {
+      background: linear-gradient(90deg, #2277ee 65%, #67a3ff 100%);
+      color: #fff;
+      border: none;
+      padding: 12px 31px;
+      font-size: 1.09rem;
+      font-family: 'Poppins', sans-serif;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px #2277ee19;
+      cursor: pointer;
+      font-weight: 700;
+      transition: background .12s, transform .11s;
+      margin-top: 5px;
+    }
+    .collabBtnCC:hover, .internshipBtnCC:hover {
+      background: linear-gradient(90deg, #184c9e 75%, #67a3ff 100%);
+      transform: scale(1.04);
+    }
+    .collabFeedback {
+      display: none;
+      background: #2277ee;
+      color: #fff;
+      font-size: 0.98rem;
+      padding: 7px 13px;
+      border-radius: 6px;
+      margin-top: 12px;
+      margin-bottom: -3px;
+      min-width: 120px;
+      box-shadow: 0 2px 8px #2277ee20;
+      text-align: center;
+      opacity: 0.98;
+    }
+    .collabSectionDivider {
+      border: none;
+      border-top: 1.5px solid #dde8fa;
+      margin: 40px 0 35px 0;
+      width: 100%;
+      max-width: 700px;
+    }
+    .internshipTipsCC {
+      background: #eaf1ff;
+      border-left: 5px solid #2277ee;
+      border-radius: 8px;
+      box-shadow: 0 1px 8px #2277ee09;
+      padding: 16px 22px;
+      color: #253052;
+      max-width: 700px;
+      width: 100%;
+      margin: 0 auto 0 auto;
+      text-align: left;
+    }
+    .internshipTipsCC strong {
+      color: #184c9e;
+    }
+    .benefitListCC {
+      margin-top: 11px;
+      margin-left: 22px;
+      padding-left: 0;
+      color: #23436a;
+      font-size: 0.99rem;
+    }
+    @media (max-width:800px) {
+      .collabCardCC, .internshipTipsCC { padding: 18px 5vw 18px 5vw;}
+      .mainWrapCC { padding: 0 0 28px 0;}
+      .collabTitleCC { font-size: 1.15rem;}
+      .collabIconCC { font-size: 1.5rem;}
+      .collabBtnCC, .internshipBtnCC { padding: 9px 3vw; font-size: 0.94rem;}
+    }
+    @media (max-width:480px) {
+      .collabCardCC, .internshipTipsCC { padding: 9px 2vw 9px 2vw;}
+      .collabTitleCC { font-size: 0.98rem;}
+      .collabBtnCC, .internshipBtnCC { padding: 7px 2vw;}
+      .collabIconCC { font-size: 1.08rem;}
+    }

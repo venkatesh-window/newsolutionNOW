@@ -1,0 +1,81 @@
+body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #f3f7fa;
+      color: #253052;
+    }
+    header {
+      background: #2277ee;
+      color: #fff;
+      text-align: center;
+      padding: 36px 16px 22px 16px;
+      border-radius: 0 0 14px 14px;
+      margin-bottom: 30px;
+    }
+    header h1 {
+      font-size: 2rem;
+      margin: 0 0 10px 0;
+      font-weight: 700;
+    }
+    header p {
+      margin: 0;
+      font-size: 1.09rem;
+      opacity: 0.93;
+    }
+    .internshipSection {
+      max-width: 900px;
+      margin: 35px auto 0 auto;
+      background: #eaf1ff;
+      padding: 32px 20px 24px 20px;
+      border-radius: 16px;
+      box-shadow: 0 2px 18px #2277ee20;
+    }
+    .internshipSection h2 {
+      color: #2277ee;
+      font-size: 1.45rem;
+      margin: 0 0 16px 0;
+      font-weight: 700;
+    }
+    .internshipIntro {
+      font-size: 1.08rem;
+      color: #384a6a;
+    }
+    .internshipTips {
+      margin: 22px 0 20px 0;
+      background: #fff;
+      border-left: 5px solid #67a3ff;
+      border-radius: 8px;
+      box-shadow: 0 1px 8px #2277ee13;
+      padding: 15px 20px;
+      font-size: 1rem;
+      color: #253052;
+    }
+    .benefitList {
+      margin: 0 0 20px 17px;
+      color: #23436a;
+      font-size: 0.99rem;
+    }
+    .internshipBtn {
+      display: inline-block;
+      margin: 10px 0 0 0;
+      background: #2277ee;
+      color: #fff;
+      border: none;
+      padding: 10px 26px;
+      font-size: 1.06rem;
+      font-family: 'Poppins', sans-serif;
+      border-radius: 7px;
+      box-shadow: 0 2px 12px #2277ee30;
+      cursor: pointer;
+      transition: background .14s;
+    }
+    .internshipBtn:hover {
+      background: #184c9e;
+    }
+    @media (max-width:700px) {
+      header h1 { font-size: 1.32rem; }
+      .internshipSection { padding: 19px 5px 16px 5px; }
+      .internshipSection h2 { font-size: 1.13rem; }
+      .internshipBtn { padding: 8px 17px; font-size: 0.98rem;}
+    }
+  

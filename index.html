@@ -1,0 +1,123 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SolutionNow | Dashboard</title>
+  <link href="https://fonts.googleapis.com/css?family=Poppins:400,500,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboardCSS.css">
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      document.querySelectorAll('a[href^="#"]').forEach(link => {
+        link.addEventListener("click", function(e){
+          const section = document.querySelector(this.getAttribute("href"));
+          if (section) {
+            e.preventDefault();
+            section.scrollIntoView({behavior:"smooth"});
+          }
+        });
+      });
+    });
+    function goTo(page){ window.location.href = page; }
+  </script>
+</head>
+<body>
+  <div class="navbar">
+    <h1>SolutionNow</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#notes">Notes</a>
+      <a href="#contact">Contact</a>
+      <a href="#about">About</a>
+    </nav>
+  </div>
+  <div class="hero" id="home">
+    <h2>One Solution for All Your Learning Needs.</h2>
+    <p>Discover skills, internships, guidance, projects, competitions & career connections in one place.</p>
+  </div>
+  <section class="dashboard">
+    <h2 class="dashboard-title">Explore Resources</h2>
+    <div class="cards">
+      <div class="card" tabindex="0" onclick="goTo('trendingSkills.html')">
+        <h3>Trending Skills</h3>
+        <p>Learn skills from basic to advanced with curated playlists.</p>
+      </div>
+      <div class="card" tabindex="0" onclick="goTo('certificate.html')">
+        <h3>Certifications</h3>
+        <p>Top industry certifications to boost your resume.</p>
+      </div>
+      <div class="card" tabindex="0" onclick="goTo('competition.html')">
+        <h3>Competitions</h3>
+        <p>Compete, learn, and grow. (Currently for CIT students only)</p>
+      </div>
+      <div class="card" tabindex="0" onclick="goTo('intershipOpurtunity.html')">
+        <h3>Internships</h3>
+        <p>Find opportunities from startups & global companies.</p>
+      </div>
+      <div class="card" tabindex="0" onclick="goTo('projectIdea.html')">
+        <h3>Projects</h3>
+        <p>500+ project ideas with source code.</p>
+      </div>
+      <div class="card" tabindex="0" onclick="goTo('link.html')">
+        <h3>Collaborate</h3>
+        <p>Connect with peers & professionals.</p>
+      </div>
+      <div class="card" tabindex="0" onclick="goTo('hrList.html')">
+        <h3>HR Contacts</h3>
+        <p>1800+ HR contacts to help land your first job.</p>
+      </div>
+      <div class="card" tabindex="0" onclick="goTo('resourses.html')">
+        <h3>Guidance & Podcasts</h3>
+        <p>Learn from industry experts & mentors.</p>
+      </div>
+    </div>
+  </section>
+  <section id="notes">
+    <div class="container">
+      <h2>📚 Notes & Study Materials</h2>
+      <p>
+        Carefully curated notes for computer science and allied engineering students.<br>
+        Learn smart, learn fast.
+      </p>
+      <a href="dsaNotes.html" target="_blank">
+        📂 View Notes Folder
+      </a>
+    </div>
+     <section id="about">
+    <h2>About Us</h2>
+    <p>
+      <strong>SolutionNow</strong> is designed to help engineering and computer science students grow their skills and careers—all in one place. We’re passionate about making learning easy, accessible, and practical.<br><br>
+      Our platform offers trending skill guides, certification info, competitions, internships, project ideas, and curated study materials. Whether you’re just starting out or aiming higher, SolutionNow is here to support your academic and professional journey.<br><br>
+      We believe in not just learning, but connecting. Collaborate with peers, reach out to industry HR contacts, and get guidance from experts and mentors. Based in Chennai, we serve students who want to learn smart and succeed faster.
+    </p>
+  </section>
+  </section>
+  <footer id="contact">
+    <div class="footer-top">
+      <div class="footer-col">
+        <h3>Solution</h3>
+        <p>Your personalized skill & career navigation platform.</p>
+        <p><strong>Location:</strong> Chennai, Tamil Nadu, India</p>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#notes">Notes</a>
+      </div>
+      
+      <div class="footer-col">
+        <h3>Connect</h3>
+        <a href="https://www.linkedin.com" target="_blank">LinkedIn</a>
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+        <a href="https://youtube.com" target="_blank">YouTube</a>
+        <a href="mailto:yourmail@gmail.com">Email Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2025 Solution. All Rights Reserved.
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Competitions & Opportunities</title>
+  <link href="https://fonts.googleapis.com/css?family=Poppins:400,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="competition.css">
+</head>
+<body>
+  <header>
+    <h1>🚀 Competitions & Opportunities</h1>
+    <p>Stay ahead by exploring the latest tech and innovation competitions.<br>
+       Participate, learn, and showcase your talent on a global stage!</p>
+  </header>
+  <div class="container">
+    <button class="toggleBtn" onclick="toggleDesc()">Show/Hide Description</button>
+    <p class="competitionIntro" id="compDesc">
+      Stay ahead by exploring the latest tech and innovation competitions.
+      Participate, learn, and showcase your talent on a global stage!
+    </p>
+    <p class="disclaimer" id="disclaimer">
+      Disclaimer: Sign in with your Cit college email id to access the document.
+    </p>
+    <div class="competitionBox">
+      <iframe 
+        id="competitionSheet"
+        src="https://docs.google.com/spreadsheets/d/19s4dN-0-rjACV0q8JIdloiMI2ErUpGo85hsNhKLkUqo/edit?gid=0#gid=0"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </div>
+  <script>
+    function toggleDesc() {
+      document.getElementById('compDesc').classList.toggle('hide');
+      document.getElementById('disclaimer').classList.toggle('hide');
+    }
+  </script>
+</body>
+</html>
+

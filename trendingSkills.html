@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trending Skills & Certifications 2026</title>
+  <link href="https://fonts.googleapis.com/css?family=Poppins:400,600&display=swap" rel="stylesheet">
+
+</head>
+  <link rel="stylesheet" href="trendingSkillsS.css">
+<body>
+  <header>
+    <h1>Trending Skills & Certifications 2026</h1>
+    <p>The best playlists for all levels: Beginner, Intermediate, Advanced.</p>
+  </header>
+  <section class="skillsSection">
+    <!-- Beginner -->
+    <div class="beginner">
+      <span class="skillLevel">Beginner</span>
+      <ul class="skillList">
+        <li>
+          <a href="https://youtube.com/playlist?list=PLu0W_9lII9agwh1XjRt242xIpHhPT2llg&si=SN7IuWuTFPAwTCqc" target="_blank">Python Programming (CodeWithHarry Full Course)</a>
+        </li>
+        <li>
+          <a href="https://youtu.be/zJSY8tbf_ys?si=WkaKhesc3l--zpT2" target="_blank">HTML, CSS, JavaScript Projects for Beginners</a>
+        </li>
+        <li>
+          <a href="https://youtu.be/WzO6VynQ7UM?si=mNrXO485QM55dVj4" target="_blank">Git & GitHub (Ultimate Beginner's Guide 2025)</a>
+        </li>
+        <li>
+          <a href="https://youtube.com/playlist?list=PLsjUcU8CQXGFFAhJI6qTA8owv3z9jBbpd&si=8KIFn_eTFm_glxFr" target="_blank">SQL & Databases (Complete Playlist)</a>
+        </li>
+        <li>
+          <a href="https://youtube.com/playlist?list=PLtK75qxsQaMLZSo7KL-PmiRarU7hrpnwK&si=2WGwnBJHg011tvH0" target="_blank">Linux Basics (Geeky Hub)</a>
+        </li>
+        <li>
+          <a href="https://youtube.com/playlist?list=PLBlnK6fEyqRgMCUAG0XRw78UA8qnv6jEx&si=Fc4HKkopAKOoFU8O" target="_blank">Computer Networks (Knowledge Gate)</a>
+        </li>
+      </ul>
+    </div>
+    <!-- Intermediate -->
+    <div class="intermediate">
+      <span class="skillLevel">Intermediate</span>
+      <ul class="skillList">
+        <li>
+          <a href="https://youtube.com/playlist?list=PLgUwDviBIf0oF6QL8m22w1hIDC1vJ_BHz&si=f_DI2zsriY-t4GuM" target="_blank">Data Structures & Algorithms (C++/Java)</a>
+        </li>
+        <li>
+          <a href="https://youtube.com/playlist?list=PLsyeobzWxl7oa1WO9n4cP3OY9nOtUcZIg&si=5W_MDSKLHe4NxnYG" target="_blank">Object-Oriented Programming</a>
+        </li>
+        <li>
+          <a href="https://youtu.be/TtPXvEcE11E?si=YVpMIgm5vGYXvkjk" target="_blank">Web Development</a>
+        </li>
+        <li>
+          <a href="https://youtube.com/playlist?list=PL9ooVrP1hQOFtZ5oAAeOgi_nH-txMcDMu&si=GNON1vQNosqNLFMJ" target="_blank">Cloud Basics</a>
+        </li>
+        <li>
+          <a href="https://youtube.com/playlist?list=PLEiEAq2VkUUKgEFXH1tBbHwq38oWYDScU&si=TBBw15vfsY7dySM9" target="_blank">Data Visualization</a>
+        </li>
+        <li>
+          <a href="https://youtu.be/Zh6CrNu_3YY?si=CLJ7HhmndAPRskVE" target="_blank">API Development</a>
+        </li>
+      </ul>
+    </div>
+    <!-- Advanced -->
+    <div class="advanced">
+      <span class="skillLevel">Advanced</span>
+      <ul class="skillList">
+        <li>
+          <a href="https://youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU&si=7kM4Zdgu3LFNbWLF" target="_blank">Machine Learning & AI</a>
+        </li>
+        <li>
+          <a href="https://youtube.com/playlist?list=PLl4APkPHzsUXseJO1a03CtfRDzr2hivbD&si=vMYWiJNMvw80QRA-" target="_blank">DevOps & CI/CD</a>
+        </li>
+        <li>
+          <a href="https://youtube.com/playlist?list=PLEiEAq2VkUUJfPOj5nRounXvf3n17PCft&si=1RLfVKWHo3tF2UgF" target="_blank">Cybersecurity</a>
+        </li>
+        <li>
+          <a href="https://youtube.com/playlist?list=PLS5SEs8ZftgUNcUVXtn2KXiE1Ui9B5UrY&si=uoubCMtm97lxvAra" target="_blank">Blockchain Development</a>
+        </li>
+        <li>
+          <a href="https://youtube.com/playlist?list=PL2hXNYim5xvop-LH93T2P75Y-09GIyHG6&si=mAWyTEdJiiYUbHKC" target="_blank">Generative AI</a>
+        </li>
+        <li>
+          <a href="https://youtu.be/PHsC_t0j1dU?si=L35wj3_-iuwbfZic" target="_blank">Data Engineering</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+  <script>
+    // Click highlight: show animation on the clicked skill row
+    document.querySelectorAll('.skillList li').forEach(function(li){
+      li.addEventListener('click', function(){
+        li.classList.remove('active'); // remove if already animating
+        void li.offsetWidth; // force reflow for restart
+        li.classList.add('active');
+        setTimeout(function(){
+          li.classList.remove('active');
+        }, 700);
+      });
+    });
+  </script>
+</body>
+</html>
+
